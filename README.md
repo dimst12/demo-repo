@@ -1,3 +1,3 @@
 # Demo-repo
 
-*italic* _This is my repo
+This is my repo
